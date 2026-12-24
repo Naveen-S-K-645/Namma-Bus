@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Update Status | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="conductor.html">Dashboard</a>
+            <a href="update-location.html">Update Location</a>
+            <a href="update-status.html">Update Status</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Update Journey Status</h1>
+            <p>
+                Inform passengers about the current journey
+                status of your assigned bus.
+            </p>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>🚦 Journey Status</h2>
+
+            <form id="statusForm">
+
+                <div class="form-group">
+                    <label for="assignedBus">Assigned Bus</label>
+
+                    <input type="text" id="assignedBus" placeholder="Loading assigned bus..." readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="journeyStatus">Select Status</label>
+
+                    <select id="journeyStatus" name="status" required>
+                        <option value="">Select journey status</option>
+                        <option value="Started Journey">
+                            Started Journey
+                        </option>
+                        <option value="On Time">
+                            On Time
+                        </option>
+                        <option value="Delayed">
+                            Delayed
+                        </option>
+                        <option value="Reached Stop">
+                            Reached Stop
+                        </option>
+                        <option value="Completed Journey">
+                            Completed Journey
+                        </option>
+                    </select>
+                </div>
+
+                <button type="submit" id="updateStatusButton" disabled>
+                    Update Status
+                </button>
+
+                <p id="statusMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="dashboard-card">
+
+            <h2>Latest Journey Status</h2>
+
+            <p>
+                Current Status:
+                <strong id="latestStatus">Unknown</strong>
+            </p>
+
+            <p>
+                Last Updated:
+                <strong id="latestUpdated">Not available</strong>
+            </p>
+
+        </section>
+
+        <section class="dashboard-info">
+
+            <h2>Instructions</h2>
+
+            <ol>
+                <li>Check your assigned bus number.</li>
+                <li>Select the correct journey status.</li>
+                <li>Press Update Status.</li>
+                <li>Wait for the confirmation message.</li>
+            </ol>
+
+        </section>
+
+        <p class="back-link">
+            <a href="conductor.html">← Back to Dashboard</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/update-status.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAMMA BUS | Conductor Dashboard</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>NAMMA BUS</h2>
+            <span>Conductor Panel</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="conductor.html">Dashboard</a>
+            <a href="update-location.html">Update Location</a>
+            <a href="update-status.html">Update Status</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="passenger-dashboard">
+
+        <!-- Welcome Section -->
+        <section class="dashboard-welcome">
+
+            <h1>Conductor Dashboard</h1>
+
+            <p>
+                Welcome,
+                <span id="conductorName">Conductor</span>!
+            </p>
+
+            <p>
+                Keep passengers informed by updating your bus location
+                and running status.
+            </p>
+
+        </section>
+
+        <!-- Assigned Bus Details -->
+        <section class="admin-management">
+
+            <h2>My Assigned Bus</h2>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">🚌</div>
+
+                    <div class="dashboard-info">
+                        <h3>Bus Number</h3>
+                        <h2 id="busNumber">Loading...</h2>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">🛣️</div>
+
+                    <div class="dashboard-info">
+                        <h3>Route</h3>
+                        <h2 id="routeName">Loading...</h2>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">📍</div>
+
+                    <div class="dashboard-info">
+                        <h3>Current Location</h3>
+                        <h2 id="currentLocation">Not Updated</h2>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">🚦</div>
+
+                    <div class="dashboard-info">
+                        <h3>Running Status</h3>
+                        <h2 id="runningStatus">Not Available</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="admin-management">
+
+            <h2>Quick Actions</h2>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+
+                    <h3>📍 Update Location</h3>
+
+                    <p>
+                        Send the latest bus location manually
+                        to passengers.
+                    </p>
+
+                    <a href="update-location.html">
+                        Update Location
+                    </a>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <h3>🚦 Update Bus Status</h3>
+
+                    <p>
+                        Inform passengers whether the bus is running,
+                        delayed or stopped.
+                    </p>
+
+                    <a href="update-status.html">
+                        Update Status
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Important Instructions -->
+        <section class="system-information">
+
+            <h2>Important Instructions</h2>
+
+            <ul>
+                <li>Update your bus location whenever it reaches a stop.</li>
+                <li>Provide accurate information to passengers.</li>
+                <li>Update the running status when the bus is delayed.</li>
+                <li>Do not send incorrect location information.</li>
+                <li>Mark the journey completed after reaching the destination.</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 NAMMA BUS - Smart Bus Tracking System</p>
+
+        <p>Conductor Dashboard</p>
+
+    </footer>
+
+    <script src="../assets/js/conductor.js"></script>
+
+</body>
+
+</html>

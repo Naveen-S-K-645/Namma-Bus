@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Update Location | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="conductor.html">Dashboard</a>
+            <a href="update-location.html">Update Location</a>
+            <a href="update-status.html">Update Status</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Update Bus Location</h1>
+            <p>
+                Submit the current bus stop and inform
+                passengers about the bus location.
+            </p>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>📍 Location Update</h2>
+
+            <form id="locationForm">
+
+                <div class="form-group">
+                    <label for="assignedBus">
+                        Assigned Bus
+                    </label>
+
+                    <input type="text" id="assignedBus" placeholder="Loading assigned bus..." readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="routeName">
+                        Bus Route
+                    </label>
+
+                    <input type="text" id="routeName" placeholder="Loading route..." readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="currentStop">
+                        Current Bus Stop
+                    </label>
+
+                    <select id="currentStop" name="current_stop" required>
+                        <option value="">
+                            Select current stop
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="locationMessage">
+                        Message for Passengers
+                    </label>
+
+                    <textarea id="locationMessage" name="message" rows="4" maxlength="500"
+                        placeholder="Example: Bus has reached Alnavar."></textarea>
+                </div>
+
+                <button type="submit" id="updateLocationButton" disabled>
+                    Submit Location
+                </button>
+
+                <p id="locationUpdateMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="dashboard-info">
+
+            <h2>Instructions</h2>
+
+            <ol>
+                <li>Check your assigned bus and route.</li>
+                <li>Select the current bus stop.</li>
+                <li>Enter a message for passengers.</li>
+                <li>Press Submit Location.</li>
+                <li>Wait for the success message.</li>
+            </ol>
+
+        </section>
+
+        <section class="dashboard-card">
+
+            <h2>Latest Submitted Location</h2>
+
+            <p>
+                Current Stop:
+                <strong id="latestStop">Not available</strong>
+            </p>
+
+            <p>
+                Last Updated:
+                <strong id="latestUpdated">Not available</strong>
+            </p>
+
+        </section>
+
+        <p class="back-link">
+            <a href="conductor.html">
+                ← Back to Dashboard
+            </a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/update-location.js"></script>
+
+</body>
+
+</html>
