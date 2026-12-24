@@ -1,0 +1,221 @@
+{
+  "users": {
+    "ADMIN_DEMO01": {
+      "user_id": "ADMIN_DEMO01",
+      "name": "Admin User",
+      "email": "admin@nammabus.com",
+      "password": "scrypt:32768:8:1$UxF639716DGbwI3m$64f4709e61157208074849cbf1e862c3a3b92e657c1bdf025b42d97d5c5c29e5cfc1b4ad1ea849f27f6959006444a2e3ae92df9629b874c19dfe6f783bad3d80",
+      "role": "admin",
+      "active": true
+    },
+    "CONDUCTOR_DEMO01": {
+      "user_id": "CONDUCTOR_DEMO01",
+      "name": "Conductor User",
+      "email": "conductor@nammabus.com",
+      "password": "scrypt:32768:8:1$UojmNTAvPcNQvApK$7bd9a3a4b7b36e71b7b056adb67e5ef3fb40a1760e610d34172521e211cc47e3c6516bc644d8114c6ea5017ed7018e0e2692959b1947f037581c2a7bf5c0407b",
+      "role": "conductor",
+      "active": true,
+      "assigned_bus": "BUS_DEMO01"
+    },
+    "PASSENGER_DEMO01": {
+      "user_id": "PASSENGER_DEMO01",
+      "name": "Passenger User",
+      "email": "passenger@nammabus.com",
+      "password": "scrypt:32768:8:1$dqQ8w63xKJUNg3dR$10b47bda59a9edd4135bdd682dc678435ead75928dc5dbe3d5944946fff2baa4d75b836256b432665721cc0f4119ccc27077068403d2f204b6ae8000604bd72e",
+      "role": "passenger",
+      "active": true
+    },
+    "672d8877-f982-497e-8516-b42844c7c13c": {
+      "user_id": "672d8877-f982-497e-8516-b42844c7c13c",
+      "name": "abc",
+      "email": "abcd@gmail.com",
+      "password": "scrypt:32768:8:1$ajOilc78EcPrUZ9N$f0c0c8b7d56e24138ae3fc4d65e65f72196c9c6639b9af52a60123cbbbee7717a9262edef981318ccdd7d858428884fdcd003dd4cb65aa73a257baddb0b0ab36",
+      "role": "passenger",
+      "active": true
+    }
+  },
+  "routes": {
+    "ROUTE_DEMO01": {
+      "route_id": "ROUTE_DEMO01",
+      "route_number": "R001",
+      "route_name": "Kalaghatagi to Dharwad",
+      "start_point": "Kalaghatagi",
+      "end_point": "Dharwad",
+      "description": "Default local route",
+      "stops": [
+        "Kalaghatagi",
+        "Dummawad",
+        "Dharwad"
+      ]
+    },
+    "ROUTE_dc1ec98fc8": {
+      "id": "ROUTE_dc1ec98fc8",
+      "route_id": "ROUTE_dc1ec98fc8",
+      "route_number": "R002",
+      "route_name": "Kalaghatagi to Tavarageri",
+      "start_point": "Kalaghatagi",
+      "end_point": "Tavarageri",
+      "description": "",
+      "stops": [
+        "Kalaghatagi",
+        "Belavantara",
+        "Tavarageri"
+      ]
+    },
+    "ROUTE_3e49013833": {
+      "id": "ROUTE_3e49013833",
+      "route_id": "ROUTE_3e49013833",
+      "route_number": "R001",
+      "route_name": "Kalaghatagi to Dharwad",
+      "start_point": "Kalaghatagi",
+      "end_point": "Dharwad",
+      "description": "",
+      "stops": [
+        "Kalaghatagi",
+        "Dharwad"
+      ]
+    }
+  },
+  "stops": {
+    "STOP_6cf91eeb31": {
+      "id": "STOP_6cf91eeb31",
+      "stop_id": "STOP_6cf91eeb31",
+      "route_id": "ROUTE_DEMO01",
+      "route_name": "Kalaghatagi to Dharwad",
+      "stop_name": "Dharwad",
+      "location": "Dharwad CBT",
+      "sequence_number": 3
+    },
+    "STOP_80bad6b6cd": {
+      "id": "STOP_80bad6b6cd",
+      "stop_id": "STOP_80bad6b6cd",
+      "route_id": "ROUTE_DEMO01",
+      "route_name": "Kalaghatagi to Dharwad",
+      "stop_name": "Dummawad",
+      "location": "Dummawad bus stop",
+      "sequence_number": 2
+    },
+    "STOP_3b4d587bca": {
+      "id": "STOP_3b4d587bca",
+      "stop_id": "STOP_3b4d587bca",
+      "route_id": "ROUTE_dc1ec98fc8",
+      "route_name": "Kalaghatagi to Tavarageri",
+      "stop_name": "Kalaghatagi",
+      "location": "kalaghatagi bus stand",
+      "sequence_number": 1
+    },
+    "STOP_ab895274f2": {
+      "id": "STOP_ab895274f2",
+      "stop_id": "STOP_ab895274f2",
+      "route_id": "ROUTE_dc1ec98fc8",
+      "route_name": "Kalaghatagi to Tavarageri",
+      "stop_name": "Belavantara",
+      "location": "Belavantara bus stop",
+      "sequence_number": 2
+    },
+    "STOP_ee0bd30230": {
+      "id": "STOP_ee0bd30230",
+      "stop_id": "STOP_ee0bd30230",
+      "route_id": "ROUTE_dc1ec98fc8",
+      "route_name": "Kalaghatagi to Tavarageri",
+      "stop_name": "Tavarageri",
+      "location": "Tavarageri bus stop",
+      "sequence_number": 3
+    },
+    "STOP_1365358f40": {
+      "id": "STOP_1365358f40",
+      "stop_id": "STOP_1365358f40",
+      "route_id": "ROUTE_DEMO01",
+      "route_name": "Kalaghatagi to Dharwad",
+      "stop_name": "Kalaghatagi",
+      "location": "kalaghatagi bus stand",
+      "sequence_number": 1
+    }
+  },
+  "buses": {
+    "BUS_DEMO01": {
+      "bus_id": "BUS_DEMO01",
+      "bus_number": "KA25 F1234",
+      "bus_name": "Namma Express",
+      "registration_number": "KA25F1234",
+      "bus_type": "Express",
+      "route_id": "ROUTE_DEMO01",
+      "status": "Active"
+    },
+    "BUS_c4016473ee": {
+      "id": "BUS_c4016473ee",
+      "bus_id": "BUS_c4016473ee",
+      "bus_number": "KA 25 F 4672",
+      "bus_name": "Namma Express",
+      "registration_number": "KA 25 F 4672",
+      "bus_type": "Ordinary",
+      "route_id": "",
+      "status": "Active"
+    },
+    "BUS_54a5b2e09d": {
+      "id": "BUS_54a5b2e09d",
+      "bus_id": "BUS_54a5b2e09d",
+      "bus_number": "KA 25 F 3252",
+      "bus_name": "Namma Express",
+      "registration_number": "KA 25 F 3252",
+      "bus_type": "Ordinary",
+      "route_id": "",
+      "status": "Active"
+    }
+  },
+  "bus_updates": {
+    "BUS_DEMO01": {
+      "latest": {
+        "bus_id": "BUS_DEMO01",
+        "current_stop": "Dharwad",
+        "status": "Completed Journey",
+        "message": "",
+        "updated_by": "CONDUCTOR_DEMO01",
+        "updated_at": "2026-12-23T08:31:45.025124+00:00"
+      },
+      "history": {
+        "-8adc209dd195489d863": {
+          "bus_id": "BUS_DEMO01",
+          "current_stop": "Kalaghatagi",
+          "status": "On Time",
+          "message": "",
+          "updated_by": "CONDUCTOR_DEMO01",
+          "updated_at": "2026-12-23T06:44:13.798283+00:00"
+        },
+        "-02d1d07def7e43b7aa5": {
+          "bus_id": "BUS_DEMO01",
+          "current_stop": "Kalaghatagi",
+          "status": "Started Journey",
+          "message": "",
+          "updated_by": "CONDUCTOR_DEMO01",
+          "updated_at": "2026-12-23T08:23:15.555054+00:00"
+        },
+        "-083a9357044440ccb2b": {
+          "bus_id": "BUS_DEMO01",
+          "current_stop": "Kalaghatagi",
+          "status": "Started Journey",
+          "message": "",
+          "updated_by": "CONDUCTOR_DEMO01",
+          "updated_at": "2026-12-23T08:31:09.274786+00:00"
+        },
+        "-c59a279834f94112aa4": {
+          "bus_id": "BUS_DEMO01",
+          "current_stop": "Dummawad",
+          "status": "Started Journey",
+          "message": "",
+          "updated_by": "CONDUCTOR_DEMO01",
+          "updated_at": "2026-12-23T08:31:21.042574+00:00"
+        },
+        "-f8d54b1def6645c3969": {
+          "bus_id": "BUS_DEMO01",
+          "current_stop": "Dharwad",
+          "status": "On Time",
+          "message": "",
+          "updated_by": "CONDUCTOR_DEMO01",
+          "updated_at": "2026-12-23T08:31:39.882792+00:00"
+        }
+      }
+    }
+  },
+  "notifications": {}
+}
