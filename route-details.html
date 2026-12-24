@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Route Details | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="passenger.html">Dashboard</a>
+            <a href="search-bus.html">Search Bus</a>
+            <a href="track-bus.html">Track Bus</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Bus Route Details</h1>
+            <p>Explore your bus route and all available stops.</p>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>Find Route</h2>
+
+            <form id="routeSearchForm">
+
+                <div class="form-group">
+                    <label for="routeId">Enter Route ID</label>
+
+                    <input type="text" id="routeId" name="routeId" placeholder="Enter route ID" required>
+                </div>
+
+                <button type="submit" id="routeSearchButton">
+                    View Route
+                </button>
+
+            </form>
+
+            <p id="routeMessage"></p>
+
+        </section>
+
+        <section class="route-information">
+
+            <div class="dashboard-card">
+
+                <h2 id="routeName">Route Information</h2>
+
+                <p>
+                    Starting Point:
+                    <strong id="startingPoint">Not available</strong>
+                </p>
+
+                <p>
+                    Destination:
+                    <strong id="destination">Not available</strong>
+                </p>
+
+                <p>
+                    Total Stops:
+                    <strong id="totalStops">0</strong>
+                </p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>Journey Stops</h2>
+
+                <div id="routeStops">
+                    <p>Enter a Route ID to view stops.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/route-details.js"></script>
+
+</body>
+
+</html>

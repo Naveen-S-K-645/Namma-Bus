@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Track Bus | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="passenger.html">Dashboard</a>
+            <a href="search-bus.html">Search Bus</a>
+            <a href="track-bus.html">Track Bus</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Track Your Bus</h1>
+            <p>
+                Check the latest location update submitted
+                by the bus conductor.
+            </p>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>Enter Bus Details</h2>
+
+            <form id="trackBusForm">
+
+                <div class="form-group">
+                    <label for="busId">Bus ID</label>
+
+                    <input type="text" id="busId" name="busId" placeholder="Enter bus ID" required>
+                </div>
+
+                <button type="submit" id="trackButton">
+                    Track Bus
+                </button>
+
+            </form>
+
+            <p id="trackMessage"></p>
+
+        </section>
+
+        <section class="tracking-section">
+
+            <h2>Bus Tracking Information</h2>
+
+            <div id="trackingDetails">
+
+                <div class="dashboard-card">
+
+                    <h3>🚌 Bus Information</h3>
+
+                    <p>
+                        Bus Number:
+                        <strong id="busNumber">Not available</strong>
+                    </p>
+
+                    <p>
+                        Route:
+                        <strong id="busRoute">Not available</strong>
+                    </p>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <h3>📍 Current Location</h3>
+
+                    <p>
+                        Current Stop:
+                        <strong id="currentStop">Waiting for update</strong>
+                    </p>
+
+                    <p>
+                        Conductor Message:
+                        <strong id="conductorMessage">No message available</strong>
+                    </p>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <h3>🚦 Journey Status</h3>
+
+                    <p>
+                        Status:
+                        <strong id="busStatus">Unknown</strong>
+                    </p>
+
+                    <p>
+                        Last Updated:
+                        <strong id="lastUpdated">Not available</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p id="autoUpdateMessage">
+                Tracking updates will appear here.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/track-bus.js"></script>
+
+</body>
+
+</html>

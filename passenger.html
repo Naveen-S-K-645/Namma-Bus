@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passenger Dashboard | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="passenger.html">Dashboard</a>
+            <a href="search-bus.html">Search Bus</a>
+            <a href="track-bus.html">Track Bus</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Welcome, <span id="passengerName">Passenger</span>!</h1>
+
+            <p>
+                Your journey becomes easier with NAMMA BUS.
+                Search buses and check their latest location updates.
+            </p>
+        </section>
+
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🔍</div>
+                <h2>Search Bus</h2>
+                <p>
+                    Find buses using your starting point
+                    and destination.
+                </p>
+                <a href="search-bus.html">Search Now →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">📍</div>
+                <h2>Track Bus</h2>
+                <p>
+                    Check the latest stop and location
+                    message sent by the conductor.
+                </p>
+                <a href="track-bus.html">Track Now →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🛣️</div>
+                <h2>Route Details</h2>
+                <p>
+                    View bus routes and the stops
+                    available along the journey.
+                </p>
+                <a href="route-details.html">View Routes →</a>
+            </div>
+
+        </section>
+
+        <section class="dashboard-info">
+            <h2>How NAMMA BUS Tracking Works</h2>
+
+            <p>
+                The conductor manually updates the current
+                bus stop and journey status. Passengers can
+                view these updates through this dashboard.
+            </p>
+
+            <p>
+                <strong>Note:</strong> This project uses
+                conductor-submitted updates and does not
+                require GPS tracking.
+            </p>
+        </section>
+
+        <section class="dashboard-notifications">
+            <h2>Notifications</h2>
+
+            <div id="notificationList">
+                <p>No notifications available.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/passenger.js"></script>
+
+</body>
+
+</html>

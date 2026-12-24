@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Bus | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🚌 NAMMA BUS</div>
+
+        <nav>
+            <a href="passenger.html">Dashboard</a>
+            <a href="search-bus.html">Search Bus</a>
+            <a href="track-bus.html">Track Bus</a>
+            <button id="logoutButton" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Find Your Bus</h1>
+            <p>Search buses between your starting point and destination.</p>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>Search Bus</h2>
+
+            <form id="searchBusForm">
+
+                <div class="form-group">
+                    <label for="from">From</label>
+
+                    <input type="text" id="from" name="from" placeholder="Example: Kalaghatagi" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="to">To</label>
+
+                    <input type="text" id="to" name="to" placeholder="Example: Dharwad" required>
+                </div>
+
+                <button type="submit" id="searchButton">
+                    Search Buses
+                </button>
+
+            </form>
+
+            <p id="searchMessage"></p>
+
+        </section>
+
+        <section class="search-results">
+
+            <h2>Available Buses</h2>
+
+            <div id="busResults">
+                <p>Enter your journey details to search for buses.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NAMMA BUS | Smart Bus Tracking System</p>
+    </footer>
+
+    <script src="../assets/js/search-bus.js"></script>
+
+</body>
+
+</html>
