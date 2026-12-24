@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAMMA BUS | Manage Users</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>NAMMA BUS</h2>
+            <span>Admin Panel</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="admin.html">Dashboard</a>
+            <a href="manage-buses.html">Buses</a>
+            <a href="manage-routes.html">Routes</a>
+            <a href="manage-stops.html">Stops</a>
+            <a href="manage-users.html">Users</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Manage Users</h1>
+            <p>View and manage passengers and conductors registered in NAMMA BUS.</p>
+        </section>
+
+        <!-- User Filter -->
+        <section class="admin-management">
+
+            <h2>Filter Users</h2>
+
+            <div class="form-group">
+
+                <label for="roleFilter">Select User Role</label>
+
+                <select id="roleFilter">
+
+                    <option value="all">All Users</option>
+                    <option value="passenger">Passengers</option>
+                    <option value="conductor">Conductors</option>
+                    <option value="admin">Administrators</option>
+
+                </select>
+
+            </div>
+
+            <button type="button" id="filterButton">
+                Apply Filter
+            </button>
+
+            <button type="button" id="refreshButton">
+                Refresh Users
+            </button>
+
+        </section>
+
+        <!-- Registered Users -->
+        <section class="admin-management">
+
+            <h2>Registered Users</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Sl.No</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="userTableBody">
+
+                        <tr>
+                            <td colspan="7">
+                                Loading users...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="userMessage"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 NAMMA BUS - Smart Bus Tracking System</p>
+        <p>Admin User Management</p>
+
+    </footer>
+
+    <script src="../assets/js/manage-users.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAMMA BUS | Manage Routes</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>NAMMA BUS</h2>
+            <span>Admin Panel</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="admin.html">Dashboard</a>
+            <a href="manage-buses.html">Buses</a>
+            <a href="manage-routes.html">Routes</a>
+            <a href="manage-stops.html">Stops</a>
+            <a href="manage-users.html">Users</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Manage Bus Routes</h1>
+            <p>Create and manage routes for NAMMA BUS.</p>
+        </section>
+
+        <!-- Add Route Form -->
+        <section class="admin-management">
+
+            <h2>Add New Route</h2>
+
+            <form id="addRouteForm">
+
+                <div class="form-group">
+                    <label for="routeNumber">Route Number</label>
+                    <input type="text" id="routeNumber" placeholder="Example: R001" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="routeName">Route Name</label>
+                    <input type="text" id="routeName" placeholder="Example: Kalaghatagi to Dharwad" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="startPoint">Starting Point</label>
+                    <input type="text" id="startPoint" placeholder="Enter starting location" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="endPoint">Destination</label>
+                    <input type="text" id="endPoint" placeholder="Enter destination" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="routeDescription">Route Description</label>
+                    <textarea id="routeDescription" rows="3" placeholder="Enter route details (optional)"></textarea>
+                </div>
+
+                <button type="submit">
+                    Add Route
+                </button>
+
+            </form>
+
+            <p id="routeMessage"></p>
+
+        </section>
+
+        <!-- Registered Routes -->
+        <section class="admin-management">
+
+            <h2>Registered Routes</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sl.No</th>
+                            <th>Route Number</th>
+                            <th>Route Name</th>
+                            <th>Starting Point</th>
+                            <th>Destination</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="routeTableBody">
+
+                        <tr>
+                            <td colspan="6">
+                                Loading routes...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 NAMMA BUS - Smart Bus Tracking System</p>
+        <p>Admin Route Management</p>
+    </footer>
+
+    <script src="../assets/js/manage-routes.js"></script>
+
+</body>
+
+</html>

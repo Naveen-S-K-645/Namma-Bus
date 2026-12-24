@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAMMA BUS | Manage Buses</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>NAMMA BUS</h2>
+            <span>Admin Panel</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="admin.html">Dashboard</a>
+            <a href="manage-buses.html">Buses</a>
+            <a href="manage-routes.html">Routes</a>
+            <a href="manage-stops.html">Stops</a>
+            <a href="manage-users.html">Users</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="passenger-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Manage Buses</h1>
+            <p>Add and manage buses registered in NAMMA BUS.</p>
+        </section>
+
+        <!-- Add Bus Form -->
+        <section class="admin-management">
+
+            <h2>Add New Bus</h2>
+
+            <form id="addBusForm">
+
+                <div class="form-group">
+                    <label for="busNumber">Bus Number</label>
+                    <input type="text" id="busNumber" placeholder="Example: KA25 F1234" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="busName">Bus Name</label>
+                    <input type="text" id="busName" placeholder="Enter bus name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registrationNumber">Registration Number</label>
+                    <input type="text" id="registrationNumber" placeholder="Enter registration number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="busType">Bus Type</label>
+
+                    <select id="busType" required>
+                        <option value="">Select Bus Type</option>
+                        <option value="Ordinary">Ordinary</option>
+                        <option value="Express">Express</option>
+                        <option value="AC">AC</option>
+                        <option value="Sleeper">Sleeper</option>
+                        <option value="Government">Government</option>
+                        <option value="Private">Private</option>
+                    </select>
+
+                </div>
+
+                <button type="submit">
+                    Add Bus
+                </button>
+
+            </form>
+
+            <p id="busMessage"></p>
+
+        </section>
+
+        <!-- Bus List -->
+        <section class="admin-management">
+
+            <h2>Registered Buses</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sl.No</th>
+                            <th>Bus Number</th>
+                            <th>Bus Name</th>
+                            <th>Registration Number</th>
+                            <th>Bus Type</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="busTableBody">
+
+                        <tr>
+                            <td colspan="6">
+                                Loading buses...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 NAMMA BUS - Smart Bus Tracking System</p>
+        <p>Admin Bus Management</p>
+    </footer>
+
+    <script src="../assets/js/manage-buses.js"></script>
+
+</body>
+
+</html>

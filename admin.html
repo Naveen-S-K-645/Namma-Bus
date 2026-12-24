@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2>NAMMA BUS</h2>
+
+        <div class="nav-links">
+            <a href="admin.html">Dashboard</a>
+            <a href="manage-buses.html">Buses</a>
+            <a href="manage-routes.html">Routes</a>
+            <a href="manage-stops.html">Stops</a>
+            <a href="manage-users.html">Users</a>
+
+            <button id="logoutButton">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Admin Dashboard -->
+    <main class="passenger-dashboard">
+
+        <!-- Welcome Section -->
+        <section class="dashboard-welcome">
+            <h1>Admin Dashboard</h1>
+            <p>Welcome, <span id="adminName">Admin</span></p>
+            <p>Manage the NAMMA BUS tracking system.</p>
+        </section>
+
+        <!-- Statistics -->
+        <section>
+            <h2>System Overview</h2>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🚌</div>
+                    <div class="dashboard-info">
+                        <h3>Total Buses</h3>
+                        <p id="totalBuses">0</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🛣️</div>
+                    <div class="dashboard-info">
+                        <h3>Total Routes</h3>
+                        <p id="totalRoutes">0</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">📍</div>
+                    <div class="dashboard-info">
+                        <h3>Total Stops</h3>
+                        <p id="totalStops">0</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">👥</div>
+                    <div class="dashboard-info">
+                        <h3>Total Users</h3>
+                        <p id="totalUsers">0</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Management Section -->
+        <section>
+            <h2>Management</h2>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🚌</div>
+                    <div class="dashboard-info">
+                        <h3>Manage Buses</h3>
+                        <p>Add buses and assign conductors.</p>
+                        <a href="manage-buses.html">Open</a>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🗺️</div>
+                    <div class="dashboard-info">
+                        <h3>Manage Routes</h3>
+                        <p>Create and manage bus routes.</p>
+                        <a href="manage-routes.html">Open</a>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🚏</div>
+                    <div class="dashboard-info">
+                        <h3>Manage Stops</h3>
+                        <p>Manage stops for each route.</p>
+                        <a href="manage-stops.html">Open</a>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">👤</div>
+                    <div class="dashboard-info">
+                        <h3>Manage Users</h3>
+                        <p>Manage passengers and conductors.</p>
+                        <a href="manage-users.html">Open</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- System Message -->
+        <p id="adminMessage" role="status"></p>
+
+    </main>
+
+    <script src="../assets/js/admin.js"></script>
+
+</body>
+
+</html>
