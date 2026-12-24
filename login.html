@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | NAMMA BUS</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="login-page">
+
+    <header class="navbar">
+        <div class="logo">
+            🚌 NAMMA <strong>BUS</strong>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-logo">🚌</div>
+
+            <h1>NAMMA BUS</h1>
+
+            <p class="auth-subtitle">
+                Welcome back! Login to continue.
+            </p>
+
+            <div class="role-display">
+                <span id="roleIcon">👤</span>
+                <span id="roleName">Passenger Login</span>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-options">
+                    <label>
+                        <input type="checkbox" id="showPassword">
+                        Show Password
+                    </label>
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+                <p id="loginMessage" role="status"></p>
+
+            </form>
+
+            <div class="register-link" id="registerLink">
+                New passenger?
+                <a href="register.html">Create Account</a>
+            </div>
+
+            <div class="back-link">
+                <a href="index.html">← Back to Home</a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="assets/js/login.js"></script>
+
+</body>
+
+</html>
